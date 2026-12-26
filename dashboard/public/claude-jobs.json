@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-25T03:12:24.315462+00:00",
-  "totalJobs": 1390,
+  "lastUpdated": "2026-12-26T09:27:31.911227+00:00",
+  "totalJobs": 1391,
   "sources": [
     "Anthropic",
     "Ashby",
@@ -10,6 +10,272 @@
     "RemoteOK"
   ],
   "jobs": [
+    {
+      "id": "as-Clera-8c3769b3-bce3-41c1-b2fd-59297702d3b2",
+      "company": "Clera",
+      "position": "Founders Associate, Customer Growth",
+      "location": "Munich",
+      "locations": [
+        "Munich"
+      ],
+      "remote": false,
+      "salary": "€48K – €65K",
+      "description": "ABOUT THE ROLE\n\nJoin a growing AI visibility software company as a technical point of contact for enterprise customers. You will guide customers from strategy through implementation, connecting business goals with technical execution and measuring the impact of their visibility in AI-powered...",
+      "applyUrl": "https://jobs.ashbyhq.com/Clera/8c3769b3-bce3-41c1-b2fd-59297702d3b2",
+      "source": "Ashby",
+      "sourceUrl": "https://jobs.ashbyhq.com/Clera/8c3769b3-bce3-41c1-b2fd-59297702d3b2",
+      "postedAt": "2026-12-25T17:24:17.694+00:00",
+      "tags": [
+        "Claude Code",
+        "Python"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "as-Clera-dffbd50d-bd50-4a83-aa13-d36567d89c48",
+      "company": "Clera",
+      "position": "AI Engineering Intern",
+      "location": "Munich",
+      "locations": [
+        "Munich"
+      ],
+      "remote": false,
+      "salary": "€20K – €30K",
+      "description": "ABOUT THE ROLE\n\nJoin an early-stage fintech team building AI-powered technology for debt and receivables management. You will work closely with engineering and product leaders to develop decision models and customer-facing features that are deployed in real-world workflows.\n\n\nWHAT YOU'LL DO\n\n -...",
+      "applyUrl": "https://jobs.ashbyhq.com/Clera/dffbd50d-bd50-4a83-aa13-d36567d89c48",
+      "source": "Ashby",
+      "sourceUrl": "https://jobs.ashbyhq.com/Clera/dffbd50d-bd50-4a83-aa13-d36567d89c48",
+      "postedAt": "2026-12-25T17:19:29.042+00:00",
+      "tags": [
+        "Claude Code",
+        "Python"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "as-Clera-72cb9cb1-2fd0-4f8b-ac64-bd1408b6370c",
+      "company": "Clera",
+      "position": "Applied AI Engineer",
+      "location": "Munich",
+      "locations": [
+        "Munich"
+      ],
+      "remote": false,
+      "salary": "",
+      "description": "ABOUT THE ROLE\n\nJoin an applied AI team building and shipping agents that address real customer problems. You will work across customers, company leadership, and engineering to take solutions from prototype to production and measure their impact.\n\n\nWHAT YOU'LL DO\n\n - Build agents and integrations...",
+      "applyUrl": "https://jobs.ashbyhq.com/Clera/72cb9cb1-2fd0-4f8b-ac64-bd1408b6370c",
+      "source": "Ashby",
+      "sourceUrl": "https://jobs.ashbyhq.com/Clera/72cb9cb1-2fd0-4f8b-ac64-bd1408b6370c",
+      "postedAt": "2026-12-25T17:02:03.960+00:00",
+      "tags": [
+        "TypeScript",
+        "Python",
+        "MCP"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "as-savvy-fe7382a6-3300-41a2-b6af-8cd18163ce8b",
+      "company": "Savvy",
+      "position": "Senior Product Manager",
+      "location": "NYC Office",
+      "locations": [
+        "NYC Office"
+      ],
+      "remote": false,
+      "salary": "$220K – $252K • Offers Equity • Competitive Relocation Package",
+      "description": "ABOUT SAVVY WEALTH:\n\nWealth management is a $545 billion industry that still runs on manual work. 75% of advisors offer no digital communication beyond email, and most still build financial plans by hand in Excel. Savvy is reinventing what it looks like to be a financial advisor. Founder Ritik...",
+      "applyUrl": "https://jobs.ashbyhq.com/savvy/fe7382a6-3300-41a2-b6af-8cd18163ce8b",
+      "source": "Ashby",
+      "sourceUrl": "https://jobs.ashbyhq.com/savvy/fe7382a6-3300-41a2-b6af-8cd18163ce8b",
+      "postedAt": "2026-12-25T16:12:13.982+00:00",
+      "tags": [
+        "Claude Code",
+        "Cursor"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "as-savvy-adc5d0c4-0944-49a0-8cf4-aaf573dda8cb",
+      "company": "Savvy",
+      "position": "Senior Engineer - Technical Staff",
+      "location": "NYC Office",
+      "locations": [
+        "NYC Office"
+      ],
+      "remote": false,
+      "salary": "$175K – $230K • Offers Equity • Competitive Relocation Package",
+      "description": "ABOUT SAVVY WEALTH:\n\nWealth management is a $545 billion industry that still runs on manual work. 75% of advisors offer no digital communication beyond email, and most still build financial plans by hand in Excel. Savvy is reinventing what it looks like to be a financial advisor. Founder Ritik...",
+      "applyUrl": "https://jobs.ashbyhq.com/savvy/adc5d0c4-0944-49a0-8cf4-aaf573dda8cb",
+      "source": "Ashby",
+      "sourceUrl": "https://jobs.ashbyhq.com/savvy/adc5d0c4-0944-49a0-8cf4-aaf573dda8cb",
+      "postedAt": "2026-12-25T16:11:57.190+00:00",
+      "tags": [
+        "Claude Code",
+        "React",
+        "Next.js",
+        "PostgreSQL",
+        "AWS",
+        "GCP",
+        "Cursor",
+        "Rails",
+        "GraphQL"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "as-savvy-f6be9992-fbb1-4e0a-846e-5ef4692d93bb",
+      "company": "Savvy",
+      "position": "Senior Engineering Manager",
+      "location": "NYC Office",
+      "locations": [
+        "NYC Office"
+      ],
+      "remote": false,
+      "salary": "$240K – $265K • Offers Equity",
+      "description": "ABOUT SAVVY WEALTH:\n\nWealth management is a $545 billion industry that still runs on manual work. 75% of advisors offer no digital communication beyond email, and most still build financial plans by hand in Excel. Savvy is reinventing what it looks like to be a financial advisor. Founder Ritik...",
+      "applyUrl": "https://jobs.ashbyhq.com/savvy/f6be9992-fbb1-4e0a-846e-5ef4692d93bb",
+      "source": "Ashby",
+      "sourceUrl": "https://jobs.ashbyhq.com/savvy/f6be9992-fbb1-4e0a-846e-5ef4692d93bb",
+      "postedAt": "2026-12-25T16:11:49.026+00:00",
+      "tags": [
+        "Claude Code",
+        "React",
+        "Next.js",
+        "PostgreSQL",
+        "Cursor",
+        "Rails",
+        "GraphQL"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "as-savvy-bb129229-28c0-439f-9cc8-72d6ca0add56",
+      "company": "Savvy",
+      "position": "Senior Developer Experience Engineer",
+      "location": "NYC Office",
+      "locations": [
+        "NYC Office"
+      ],
+      "remote": false,
+      "salary": "$180K – $235K • Offers Equity • Competitive Relocation Package",
+      "description": "ABOUT SAVVY WEALTH:\n\nWealth management is a $545 billion industry that still runs on manual work. 75% of advisors offer no digital communication beyond email, and most still build financial plans by hand in Excel. Savvy is reinventing what it looks like to be a financial advisor. Founder Ritik...",
+      "applyUrl": "https://jobs.ashbyhq.com/savvy/bb129229-28c0-439f-9cc8-72d6ca0add56",
+      "source": "Ashby",
+      "sourceUrl": "https://jobs.ashbyhq.com/savvy/bb129229-28c0-439f-9cc8-72d6ca0add56",
+      "postedAt": "2026-12-25T16:11:41.651+00:00",
+      "tags": [
+        "Claude Code",
+        "Cursor"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "as-savvy-14acb822-9ce3-48b1-9476-3fc215f9c9ef",
+      "company": "Savvy",
+      "position": "Senior Agent Harness Engineer",
+      "location": "NYC Office",
+      "locations": [
+        "NYC Office"
+      ],
+      "remote": false,
+      "salary": "$180K – $235K • Offers Equity • Competitive Relocation Package",
+      "description": "ABOUT SAVVY WEALTH:\n\nWealth management is a $545 billion industry that still runs on manual work. 75% of advisors offer no digital communication beyond email, and most still build financial plans by hand in Excel. Savvy is reinventing what it looks like to be a financial advisor. Founder Ritik...",
+      "applyUrl": "https://jobs.ashbyhq.com/savvy/14acb822-9ce3-48b1-9476-3fc215f9c9ef",
+      "source": "Ashby",
+      "sourceUrl": "https://jobs.ashbyhq.com/savvy/14acb822-9ce3-48b1-9476-3fc215f9c9ef",
+      "postedAt": "2026-12-25T16:11:09.226+00:00",
+      "tags": [
+        "Claude Code",
+        "Cursor"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "as-savvy-5d54ee07-15d5-420e-bc73-24319cffe11a",
+      "company": "Savvy",
+      "position": "Product Manager",
+      "location": "NYC Office",
+      "locations": [
+        "NYC Office"
+      ],
+      "remote": false,
+      "salary": "$170K – $200K • Offers Equity • Competitive Relocation Package",
+      "description": "ABOUT SAVVY WEALTH:\n\nWealth management is a $545 billion industry that still runs on manual work. 75% of advisors offer no digital communication beyond email, and most still build financial plans by hand in Excel. Savvy is reinventing what it looks like to be a financial advisor. Founder Ritik...",
+      "applyUrl": "https://jobs.ashbyhq.com/savvy/5d54ee07-15d5-420e-bc73-24319cffe11a",
+      "source": "Ashby",
+      "sourceUrl": "https://jobs.ashbyhq.com/savvy/5d54ee07-15d5-420e-bc73-24319cffe11a",
+      "postedAt": "2026-12-25T16:10:51.872+00:00",
+      "tags": [
+        "Claude Code",
+        "Cursor"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "as-savvy-3003667b-0c14-48be-9537-6d262321e4f3",
+      "company": "Savvy",
+      "position": "Product Lead",
+      "location": "NYC Office",
+      "locations": [
+        "NYC Office"
+      ],
+      "remote": false,
+      "salary": "$206K – $292K • Offers Equity • Competitive Relocation Package",
+      "description": "ABOUT SAVVY WEALTH:\n\nWealth management is a $545 billion industry that still runs on manual work. 75% of advisors offer no digital communication beyond email, and most still build financial plans by hand in Excel. Savvy is reinventing what it looks like to be a financial advisor. Founder Ritik...",
+      "applyUrl": "https://jobs.ashbyhq.com/savvy/3003667b-0c14-48be-9537-6d262321e4f3",
+      "source": "Ashby",
+      "sourceUrl": "https://jobs.ashbyhq.com/savvy/3003667b-0c14-48be-9537-6d262321e4f3",
+      "postedAt": "2026-12-25T16:10:43.117+00:00",
+      "tags": [
+        "Claude Code",
+        "Cursor"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "as-savvy-7315a9b5-177a-443b-8f25-af7660c25324",
+      "company": "Savvy",
+      "position": "Forward Deployed Engineering Manager",
+      "location": "NYC Office",
+      "locations": [
+        "NYC Office"
+      ],
+      "remote": false,
+      "salary": "$235K – $265K • Offers Equity",
+      "description": "ABOUT SAVVY WEALTH:\n\nWealth management is a $545 billion industry that still runs on manual work. 75% of advisors offer no digital communication beyond email, and most still build financial plans by hand in Excel. Savvy is reinventing what it looks like to be a financial advisor. Founder Ritik...",
+      "applyUrl": "https://jobs.ashbyhq.com/savvy/7315a9b5-177a-443b-8f25-af7660c25324",
+      "source": "Ashby",
+      "sourceUrl": "https://jobs.ashbyhq.com/savvy/7315a9b5-177a-443b-8f25-af7660c25324",
+      "postedAt": "2026-12-25T16:08:57.720+00:00",
+      "tags": [
+        "Claude Code",
+        "Cursor"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "rok-remote-senior-revenue-analytics-analyst-gitlab-1139522",
+      "company": "GitLab",
+      "position": "Senior Revenue Analytics Analyst",
+      "location": "Remote (US Only)",
+      "locations": [
+        "US Only"
+      ],
+      "remote": true,
+      "salary": "",
+      "description": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the...",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-revenue-analytics-analyst-gitlab-1139522",
+      "source": "RemoteOK",
+      "sourceUrl": "https://remoteok.com/remote-jobs/remote-senior-revenue-analytics-analyst-gitlab-1139522",
+      "postedAt": "2026-12-25T01:00:21+00:00",
+      "tags": [
+        "Claude Code",
+        "Python",
+        "MCP"
+      ],
+      "companyIcon": ""
+    },
     {
       "id": "gr-coast-6212510004",
       "company": "Coast",
@@ -244,28 +510,6 @@
         "Cursor"
       ],
       "companyIcon": "https://intercom.com/favicon.ico"
-    },
-    {
-      "id": "gr-gitlab-8999384002",
-      "company": "GitLab",
-      "position": "Senior Revenue Analytics Analyst ",
-      "location": "Remote, United States",
-      "locations": [
-        "Remote, United States"
-      ],
-      "remote": true,
-      "salary": "",
-      "description": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the...",
-      "applyUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8999384002",
-      "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8999384002",
-      "postedAt": "2026-12-24T09:48:59-05:00",
-      "tags": [
-        "Claude Code",
-        "Python",
-        "MCP"
-      ],
-      "companyIcon": "https://gitlab.com/favicon.ico"
     },
     {
       "id": "gr-databento-8406501",
@@ -871,186 +1115,6 @@
         "Kubernetes",
         "Cursor",
         "Copilot"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "as-savvy-fe7382a6-3300-41a2-b6af-8cd18163ce8b",
-      "company": "Savvy",
-      "position": "Senior Product Manager",
-      "location": "NYC Office",
-      "locations": [
-        "NYC Office"
-      ],
-      "remote": false,
-      "salary": "$220K – $252K • Offers Equity • Competitive Relocation Package",
-      "description": "ABOUT SAVVY WEALTH:\n\nWealth management is a $545 billion industry that still runs on manual work. 75% of advisors offer no digital communication beyond email, and most still build financial plans by hand in Excel. Savvy is reinventing what it looks like to be a financial advisor. Founder Ritik...",
-      "applyUrl": "https://jobs.ashbyhq.com/savvy/fe7382a6-3300-41a2-b6af-8cd18163ce8b",
-      "source": "Ashby",
-      "sourceUrl": "https://jobs.ashbyhq.com/savvy/fe7382a6-3300-41a2-b6af-8cd18163ce8b",
-      "postedAt": "2026-12-23T16:12:12.296+00:00",
-      "tags": [
-        "Claude Code",
-        "Cursor"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "as-savvy-adc5d0c4-0944-49a0-8cf4-aaf573dda8cb",
-      "company": "Savvy",
-      "position": "Senior Engineer - Technical Staff",
-      "location": "NYC Office",
-      "locations": [
-        "NYC Office"
-      ],
-      "remote": false,
-      "salary": "$175K – $230K • Offers Equity • Competitive Relocation Package",
-      "description": "ABOUT SAVVY WEALTH:\n\nWealth management is a $545 billion industry that still runs on manual work. 75% of advisors offer no digital communication beyond email, and most still build financial plans by hand in Excel. Savvy is reinventing what it looks like to be a financial advisor. Founder Ritik...",
-      "applyUrl": "https://jobs.ashbyhq.com/savvy/adc5d0c4-0944-49a0-8cf4-aaf573dda8cb",
-      "source": "Ashby",
-      "sourceUrl": "https://jobs.ashbyhq.com/savvy/adc5d0c4-0944-49a0-8cf4-aaf573dda8cb",
-      "postedAt": "2026-12-23T16:11:48.384+00:00",
-      "tags": [
-        "Claude Code",
-        "React",
-        "Next.js",
-        "PostgreSQL",
-        "AWS",
-        "GCP",
-        "Cursor",
-        "Rails",
-        "GraphQL"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "as-savvy-f6be9992-fbb1-4e0a-846e-5ef4692d93bb",
-      "company": "Savvy",
-      "position": "Senior Engineering Manager",
-      "location": "NYC Office",
-      "locations": [
-        "NYC Office"
-      ],
-      "remote": false,
-      "salary": "$240K – $265K • Offers Equity",
-      "description": "ABOUT SAVVY WEALTH:\n\nWealth management is a $545 billion industry that still runs on manual work. 75% of advisors offer no digital communication beyond email, and most still build financial plans by hand in Excel. Savvy is reinventing what it looks like to be a financial advisor. Founder Ritik...",
-      "applyUrl": "https://jobs.ashbyhq.com/savvy/f6be9992-fbb1-4e0a-846e-5ef4692d93bb",
-      "source": "Ashby",
-      "sourceUrl": "https://jobs.ashbyhq.com/savvy/f6be9992-fbb1-4e0a-846e-5ef4692d93bb",
-      "postedAt": "2026-12-23T16:11:40.545+00:00",
-      "tags": [
-        "Claude Code",
-        "React",
-        "Next.js",
-        "PostgreSQL",
-        "Cursor",
-        "Rails",
-        "GraphQL"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "as-savvy-bb129229-28c0-439f-9cc8-72d6ca0add56",
-      "company": "Savvy",
-      "position": "Senior Developer Experience Engineer",
-      "location": "NYC Office",
-      "locations": [
-        "NYC Office"
-      ],
-      "remote": false,
-      "salary": "$180K – $235K • Offers Equity • Competitive Relocation Package",
-      "description": "ABOUT SAVVY WEALTH:\n\nWealth management is a $545 billion industry that still runs on manual work. 75% of advisors offer no digital communication beyond email, and most still build financial plans by hand in Excel. Savvy is reinventing what it looks like to be a financial advisor. Founder Ritik...",
-      "applyUrl": "https://jobs.ashbyhq.com/savvy/bb129229-28c0-439f-9cc8-72d6ca0add56",
-      "source": "Ashby",
-      "sourceUrl": "https://jobs.ashbyhq.com/savvy/bb129229-28c0-439f-9cc8-72d6ca0add56",
-      "postedAt": "2026-12-23T16:11:03.477+00:00",
-      "tags": [
-        "Claude Code",
-        "Cursor"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "as-savvy-14acb822-9ce3-48b1-9476-3fc215f9c9ef",
-      "company": "Savvy",
-      "position": "Senior Agent Harness Engineer",
-      "location": "NYC Office",
-      "locations": [
-        "NYC Office"
-      ],
-      "remote": false,
-      "salary": "$180K – $235K • Offers Equity • Competitive Relocation Package",
-      "description": "ABOUT SAVVY WEALTH:\n\nWealth management is a $545 billion industry that still runs on manual work. 75% of advisors offer no digital communication beyond email, and most still build financial plans by hand in Excel. Savvy is reinventing what it looks like to be a financial advisor. Founder Ritik...",
-      "applyUrl": "https://jobs.ashbyhq.com/savvy/14acb822-9ce3-48b1-9476-3fc215f9c9ef",
-      "source": "Ashby",
-      "sourceUrl": "https://jobs.ashbyhq.com/savvy/14acb822-9ce3-48b1-9476-3fc215f9c9ef",
-      "postedAt": "2026-12-23T16:10:30.617+00:00",
-      "tags": [
-        "Claude Code",
-        "Cursor"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "as-savvy-5d54ee07-15d5-420e-bc73-24319cffe11a",
-      "company": "Savvy",
-      "position": "Product Manager",
-      "location": "NYC Office",
-      "locations": [
-        "NYC Office"
-      ],
-      "remote": false,
-      "salary": "$170K – $200K • Offers Equity • Competitive Relocation Package",
-      "description": "ABOUT SAVVY WEALTH:\n\nWealth management is a $545 billion industry that still runs on manual work. 75% of advisors offer no digital communication beyond email, and most still build financial plans by hand in Excel. Savvy is reinventing what it looks like to be a financial advisor. Founder Ritik...",
-      "applyUrl": "https://jobs.ashbyhq.com/savvy/5d54ee07-15d5-420e-bc73-24319cffe11a",
-      "source": "Ashby",
-      "sourceUrl": "https://jobs.ashbyhq.com/savvy/5d54ee07-15d5-420e-bc73-24319cffe11a",
-      "postedAt": "2026-12-23T16:10:18.910+00:00",
-      "tags": [
-        "Claude Code",
-        "Cursor"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "as-savvy-3003667b-0c14-48be-9537-6d262321e4f3",
-      "company": "Savvy",
-      "position": "Product Lead",
-      "location": "NYC Office",
-      "locations": [
-        "NYC Office"
-      ],
-      "remote": false,
-      "salary": "$206K – $292K • Offers Equity • Competitive Relocation Package",
-      "description": "ABOUT SAVVY WEALTH:\n\nWealth management is a $545 billion industry that still runs on manual work. 75% of advisors offer no digital communication beyond email, and most still build financial plans by hand in Excel. Savvy is reinventing what it looks like to be a financial advisor. Founder Ritik...",
-      "applyUrl": "https://jobs.ashbyhq.com/savvy/3003667b-0c14-48be-9537-6d262321e4f3",
-      "source": "Ashby",
-      "sourceUrl": "https://jobs.ashbyhq.com/savvy/3003667b-0c14-48be-9537-6d262321e4f3",
-      "postedAt": "2026-12-23T16:09:59.597+00:00",
-      "tags": [
-        "Claude Code",
-        "Cursor"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "as-savvy-7315a9b5-177a-443b-8f25-af7660c25324",
-      "company": "Savvy",
-      "position": "Forward Deployed Engineering Manager",
-      "location": "NYC Office",
-      "locations": [
-        "NYC Office"
-      ],
-      "remote": false,
-      "salary": "$235K – $265K • Offers Equity",
-      "description": "ABOUT SAVVY WEALTH:\n\nWealth management is a $545 billion industry that still runs on manual work. 75% of advisors offer no digital communication beyond email, and most still build financial plans by hand in Excel. Savvy is reinventing what it looks like to be a financial advisor. Founder Ritik...",
-      "applyUrl": "https://jobs.ashbyhq.com/savvy/7315a9b5-177a-443b-8f25-af7660c25324",
-      "source": "Ashby",
-      "sourceUrl": "https://jobs.ashbyhq.com/savvy/7315a9b5-177a-443b-8f25-af7660c25324",
-      "postedAt": "2026-12-23T16:08:58.468+00:00",
-      "tags": [
-        "Claude Code",
-        "Cursor"
       ],
       "companyIcon": ""
     },
@@ -3528,27 +3592,6 @@
         "AWS",
         "Redis",
         "MCP"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "rok-remote-gtm-data-lead-clickhouse-1139375",
-      "company": "ClickHouse",
-      "position": "GTM Data Lead",
-      "location": "Remote (US Only)",
-      "locations": [
-        "US Only"
-      ],
-      "remote": true,
-      "salary": "$150k–$220k",
-      "description": "ClickHouse is hiring a GTM Data Lead to build and lead the team that powers our go-to-market organization with data. In this role, you will set the direction for our GTM data system and the team behind it: the models, metrics, and tools that Sales and Revenue Operations run on every day. In this...",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-gtm-data-lead-clickhouse-1139375",
-      "source": "RemoteOK",
-      "sourceUrl": "https://remoteok.com/remote-jobs/remote-gtm-data-lead-clickhouse-1139375",
-      "postedAt": "2026-12-21T20:20:07+00:00",
-      "tags": [
-        "Claude Code",
-        "Python"
       ],
       "companyIcon": ""
     },
@@ -6088,12 +6131,14 @@
       "id": "as-gc-ai-7fafc91c-d3b3-4c1c-a2ac-9aa1b02cda86",
       "company": "Gc Ai",
       "position": "MTS Software Factory ",
-      "location": "Remote - United States",
+      "location": "Remote - United States · San Mateo, California · Remote - Canada",
       "locations": [
-        "Remote - United States"
+        "Remote - United States",
+        "San Mateo, California",
+        "Remote - Canada"
       ],
       "remote": true,
-      "salary": "$166K – $386K • Multiple Ranges",
+      "salary": "$115K – $449K • Multiple Ranges",
       "description": "GC AI https://gc.ai/ is the legal intelligence platform built for in-house legal teams and companies. Your decisions shape the product, your impact is immediate, and you own your work from day one.\n\nMore than 2,100 companies https://gc.ai/customers run their legal work on GC AI, including 300+...",
       "applyUrl": "https://jobs.ashbyhq.com/gc-ai/7fafc91c-d3b3-4c1c-a2ac-9aa1b02cda86",
       "source": "Ashby",
@@ -6965,31 +7010,24 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-bybit-5015081101",
+      "id": "gr-bybit-4908928101",
       "company": "Bybit",
       "position": "Principal Backend Development Engineer",
-      "location": "Abu Dhabi, UAE · Kuala Lumpur, Malaysia",
+      "location": "Kuala Lumpur, Malaysia",
       "locations": [
-        "Abu Dhabi, UAE",
         "Kuala Lumpur, Malaysia"
       ],
       "remote": false,
       "salary": "",
       "description": "About Us Established in 2018, Bybit is one of the world’s leading cryptocurrency exchanges and digital financial platforms, serving over 90 million users across more than 200 countries and regions. Powered by world-class technology and a user-first mindset, Bybit delivers a seamless ecosystem...",
-      "applyUrl": "https://job-boards.eu.greenhouse.io/bybit/jobs/5015081101",
+      "applyUrl": "https://job-boards.eu.greenhouse.io/bybit/jobs/4908928101",
       "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.eu.greenhouse.io/bybit/jobs/5015081101",
+      "sourceUrl": "https://job-boards.eu.greenhouse.io/bybit/jobs/4908928101",
       "postedAt": "2026-12-17T01:36:14-05:00",
       "tags": [
         "Claude Code",
-        "Go",
-        "Firebase",
-        "Kubernetes",
         "Cursor",
-        "Copilot",
-        "Java",
-        "Redis",
-        "MySQL"
+        "Java"
       ],
       "companyIcon": ""
     },
@@ -7546,19 +7584,19 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-samsara-8109358",
+      "id": "gr-samsara-7752678",
       "company": "Samsara",
       "position": "Staff Software Engineer, DevEx",
-      "location": "Remote - Canada",
+      "location": "Remote - US",
       "locations": [
-        "Remote - Canada"
+        "Remote - US"
       ],
       "remote": true,
       "salary": "",
       "description": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping...",
-      "applyUrl": "https://www.samsara.com/company/careers/roles/8109358?gh_jid=8109358",
+      "applyUrl": "https://www.samsara.com/company/careers/roles/7752678?gh_jid=7752678",
       "source": "Greenhouse",
-      "sourceUrl": "https://www.samsara.com/company/careers/roles/8109358?gh_jid=8109358",
+      "sourceUrl": "https://www.samsara.com/company/careers/roles/7752678?gh_jid=7752678",
       "postedAt": "2026-12-16T12:21:40-05:00",
       "tags": [
         "Claude Code",
@@ -9474,7 +9512,7 @@
       ],
       "remote": false,
       "salary": "",
-      "description": "About Plaud Inc.\n\nPlaud is building the real-world AI interface for professionals to amplify intelligence, elevate productivity and performance, loved by over 3,000,000 users worldwide since 2023. With a mission to amplify human intelligence, Plaud captures, structures, and compounds the...",
+      "description": "About Plaud Inc.\n\nPlaud is the wearable AI companion that turns your conversations into your best work, so you are free to focus on what matters. Plaud devices, from Plaud Note Pro and Plaud NotePin S to Plaud One earbuds, capture every conversation and the intent behind each decision. Plaud...",
       "applyUrl": "https://jobs.ashbyhq.com/Plaud/005b098a-b3e1-42c3-9f4a-87c8833d563c",
       "source": "Ashby",
       "sourceUrl": "https://jobs.ashbyhq.com/Plaud/005b098a-b3e1-42c3-9f4a-87c8833d563c",
@@ -9547,7 +9585,7 @@
       ],
       "remote": false,
       "salary": "",
-      "description": "About Plaud Inc.\n\nPlaud is building the real-world AI interface for professionals to amplify intelligence, elevate productivity and performance, loved by over 3,000,000 users worldwide since 2023. With a mission to amplify human intelligence, Plaud captures, structures, and compounds the...",
+      "description": "About Plaud Inc.\n\nPlaud is the wearable AI companion that turns your conversations into your best work, so you are free to focus on what matters. Plaud devices, from Plaud Note Pro and Plaud NotePin S to Plaud One earbuds, capture every conversation and the intent behind each decision. Plaud...",
       "applyUrl": "https://jobs.ashbyhq.com/Plaud/5731b0e8-885d-4841-a77b-1087e4ca36ee",
       "source": "Ashby",
       "sourceUrl": "https://jobs.ashbyhq.com/Plaud/5731b0e8-885d-4841-a77b-1087e4ca36ee",
@@ -9567,7 +9605,7 @@
       ],
       "remote": false,
       "salary": "",
-      "description": "About Plaud Inc.\n\nPlaud is building the real-world AI interface for professionals to amplify intelligence, elevate productivity and performance, loved by over 3,000,000 users worldwide since 2023. With a mission to amplify human intelligence, Plaud captures, structures, and compounds the...",
+      "description": "About Plaud Inc.\n\nPlaud is the wearable AI companion that turns your conversations into your best work, so you are free to focus on what matters. Plaud devices, from Plaud Note Pro and Plaud NotePin S to Plaud One earbuds, capture every conversation and the intent behind each decision. Plaud...",
       "applyUrl": "https://jobs.ashbyhq.com/Plaud/e0b05384-2fad-4948-95b7-2b312afe9b38",
       "source": "Ashby",
       "sourceUrl": "https://jobs.ashbyhq.com/Plaud/e0b05384-2fad-4948-95b7-2b312afe9b38",
@@ -9613,7 +9651,7 @@
       ],
       "remote": false,
       "salary": "",
-      "description": "About Plaud Inc.\n\nPlaud is building the real-world AI interface for professionals to amplify intelligence, elevate productivity and performance, loved by over 3,000,000 users worldwide since 2023. With a mission to amplify human intelligence, Plaud captures, structures, and compounds the...",
+      "description": "About Plaud Inc.\n\nPlaud is the wearable AI companion that turns your conversations into your best work, so you are free to focus on what matters. Plaud devices, from Plaud Note Pro and Plaud NotePin S to Plaud One earbuds, capture every conversation and the intent behind each decision. Plaud...",
       "applyUrl": "https://jobs.ashbyhq.com/Plaud/64bb3fed-e6d3-4095-8226-c7c086da8435",
       "source": "Ashby",
       "sourceUrl": "https://jobs.ashbyhq.com/Plaud/64bb3fed-e6d3-4095-8226-c7c086da8435",
@@ -9854,7 +9892,7 @@
       ],
       "remote": false,
       "salary": "$147K-$219K",
-      "description": "About Plaud Inc.\n\nPlaud is building the real-world AI interface for professionals to amplify intelligence, elevate productivity and performance, loved by over 3,000,000 users worldwide since 2023. With a mission to amplify human intelligence, Plaud captures, structures, and compounds the...",
+      "description": "About Plaud Inc.\n\nPlaud is the wearable AI companion that turns your conversations into your best work, so you are free to focus on what matters. Plaud devices, from Plaud Note Pro and Plaud NotePin S to Plaud One earbuds, capture every conversation and the intent behind each decision. Plaud...",
       "applyUrl": "https://jobs.ashbyhq.com/Plaud/36b5d86d-6a3b-46a3-a67e-247a62db7569",
       "source": "Ashby",
       "sourceUrl": "https://jobs.ashbyhq.com/Plaud/36b5d86d-6a3b-46a3-a67e-247a62db7569",
@@ -9876,7 +9914,7 @@
       ],
       "remote": false,
       "salary": "$147K-$219K",
-      "description": "About Plaud Inc.\n\nPlaud is building the real-world AI interface for professionals to amplify intelligence, elevate productivity and performance, loved by over 3,000,000 users worldwide since 2023. With a mission to amplify human intelligence, Plaud captures, structures, and compounds the...",
+      "description": "About Plaud Inc.\n\nPlaud is the wearable AI companion that turns your conversations into your best work, so you are free to focus on what matters. Plaud devices, from Plaud Note Pro and Plaud NotePin S to Plaud One earbuds, capture every conversation and the intent behind each decision. Plaud...",
       "applyUrl": "https://jobs.ashbyhq.com/Plaud/e571b286-49df-4ad6-a3a5-29a4dd026a09",
       "source": "Ashby",
       "sourceUrl": "https://jobs.ashbyhq.com/Plaud/e571b286-49df-4ad6-a3a5-29a4dd026a09",
@@ -10640,7 +10678,7 @@
       ],
       "remote": false,
       "salary": "",
-      "description": "About Plaud Inc.\n\nPlaud is building the real-world AI interface for professionals to amplify intelligence, elevate productivity and performance, loved by over 3,000,000 users worldwide since 2023. With a mission to amplify human intelligence, Plaud captures, structures, and compounds the...",
+      "description": "About Plaud Inc.\n\nPlaud is the wearable AI companion that turns your conversations into your best work, so you are free to focus on what matters. Plaud devices, from Plaud Note Pro and Plaud NotePin S to Plaud One earbuds, capture every conversation and the intent behind each decision. Plaud...",
       "applyUrl": "https://jobs.ashbyhq.com/Plaud/a6177def-caa7-4c8e-88d3-3d937a3d2969",
       "source": "Ashby",
       "sourceUrl": "https://jobs.ashbyhq.com/Plaud/a6177def-caa7-4c8e-88d3-3d937a3d2969",
@@ -14201,7 +14239,7 @@
       ],
       "remote": false,
       "salary": "",
-      "description": "About Plaud Inc.\n\nPlaud is building the real-world AI interface for professionals to amplify intelligence, elevate productivity and performance, loved by over 3,000,000 users worldwide since 2023. With a mission to amplify human intelligence, Plaud captures, structures, and compounds the...",
+      "description": "About Plaud Inc.\n\nPlaud is the wearable AI companion that turns your conversations into your best work, so you are free to focus on what matters. Plaud devices, from Plaud Note Pro and Plaud NotePin S to Plaud One earbuds, capture every conversation and the intent behind each decision. Plaud...",
       "applyUrl": "https://jobs.ashbyhq.com/Plaud/1db1a6c8-f711-46db-9a56-d52c9cb2833e",
       "source": "Ashby",
       "sourceUrl": "https://jobs.ashbyhq.com/Plaud/1db1a6c8-f711-46db-9a56-d52c9cb2833e",
@@ -17766,7 +17804,7 @@
       ],
       "remote": false,
       "salary": "",
-      "description": "About Plaud Inc.\n\nPlaud is building the real-world AI interface for professionals to amplify intelligence, elevate productivity and performance, loved by over 3,000,000 users worldwide since 2023. With a mission to amplify human intelligence, Plaud captures, structures, and compounds the...",
+      "description": "About Plaud Inc.\n\nPlaud is the wearable AI companion that turns your conversations into your best work, so you are free to focus on what matters. Plaud devices, from Plaud Note Pro and Plaud NotePin S to Plaud One earbuds, capture every conversation and the intent behind each decision. Plaud...",
       "applyUrl": "https://jobs.ashbyhq.com/Plaud/f8aaeb21-6813-4776-8bb8-14b6f188359e",
       "source": "Ashby",
       "sourceUrl": "https://jobs.ashbyhq.com/Plaud/f8aaeb21-6813-4776-8bb8-14b6f188359e",
@@ -17787,7 +17825,7 @@
       ],
       "remote": false,
       "salary": "",
-      "description": "About Plaud Inc.\n\nPlaud is building the real-world AI interface for professionals to amplify intelligence, elevate productivity and performance, loved by over 3,000,000 users worldwide since 2023. With a mission to amplify human intelligence, Plaud captures, structures, and compounds the...",
+      "description": "About Plaud Inc.\n\nPlaud is the wearable AI companion that turns your conversations into your best work, so you are free to focus on what matters. Plaud devices, from Plaud Note Pro and Plaud NotePin S to Plaud One earbuds, capture every conversation and the intent behind each decision. Plaud...",
       "applyUrl": "https://jobs.ashbyhq.com/Plaud/1349593f-77f7-4b11-a892-ee71fa1befa5",
       "source": "Ashby",
       "sourceUrl": "https://jobs.ashbyhq.com/Plaud/1349593f-77f7-4b11-a892-ee71fa1befa5",
@@ -22793,27 +22831,6 @@
         "Cursor",
         "Java",
         "Vue.js"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "as-kin-c890833a-b6b2-40d2-a028-177efbb46efa",
-      "company": "Kin",
-      "position": "Senior Analyst, Attribute Analytics (Imagery & Property Data)",
-      "location": "Remote (United States)",
-      "locations": [
-        "Remote (United States)"
-      ],
-      "remote": true,
-      "salary": "$119,774 – $131,955 • Offers Equity",
-      "description": "Quick Summary\nTurn listing photos and aerial imagery into property data Kin can trust. Build the models, prove they pay off, and use AI daily. 5+ years analytics required.\n\nWho we are\n\nKin makes life simpler, more affordable, and better for homeowners — especially in the places where climate risks,...",
-      "applyUrl": "https://jobs.ashbyhq.com/kin/c890833a-b6b2-40d2-a028-177efbb46efa",
-      "source": "Ashby",
-      "sourceUrl": "https://jobs.ashbyhq.com/kin/c890833a-b6b2-40d2-a028-177efbb46efa",
-      "postedAt": "2026-11-16T19:17:16.178+00:00",
-      "tags": [
-        "Claude Code",
-        "Python"
       ],
       "companyIcon": ""
     },

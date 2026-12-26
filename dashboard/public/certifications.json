@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-25T03:13:30Z",
+  "lastUpdated": "2026-12-26T09:27:56Z",
   "sources": [
     "Anthropic Academy",
     "Anthropic Partner Academy",
@@ -697,63 +697,6 @@
       "url": "https://anthropic.skilljar.com/deploying-claude-enterprise-with-confidence",
       "addedAt": "2026-11-06",
       "verifiedAt": "2026-12-02"
-    },
-    {
-      "provider": "GitHub",
-      "categories": [
-        "AI & Agents"
-      ],
-      "eligibility": "public",
-      "topics": [],
-      "source": "microsoft-learn-github",
-      "id": "github-copilot",
-      "kind": "certification",
-      "title": "GitHub Copilot",
-      "description": "Candidates for this exam should possess expertise in using GitHub Copilot to improve software development productivity, quality, and security. This includes responsible AI use, prompt engineering, Copilot features across various plans, and privacy safeguards.",
-      "url": "https://learn.microsoft.com/en-us/credentials/certifications/github-copilot/",
-      "level": "Intermediate",
-      "role": "Developer",
-      "platform": "Microsoft Learn",
-      "addedAt": "2026-11-06",
-      "verifiedAt": "2026-12-25"
-    },
-    {
-      "provider": "GitHub",
-      "categories": [
-        "AI & Agents"
-      ],
-      "eligibility": "public",
-      "topics": [],
-      "source": "microsoft-learn-github",
-      "id": "github-agentic-ai-developer",
-      "kind": "certification",
-      "title": "GitHub Certified: Agentic AI Developer",
-      "description": "You should have subject matter expertise in operating, integrating, supervising, and governing AI agents inside production-grade SDLC workflows and development environments, ensuring reliability, safety, and velocity using GitHub as the system of record and control plane.",
-      "url": "https://learn.microsoft.com/en-us/credentials/certifications/agentic-ai-developer/",
-      "level": "Intermediate",
-      "role": "Developer",
-      "platform": "Microsoft Learn",
-      "addedAt": "2026-11-06",
-      "verifiedAt": "2026-12-25"
-    },
-    {
-      "provider": "GitHub",
-      "categories": [
-        "AI & Agents"
-      ],
-      "eligibility": "public",
-      "topics": [],
-      "source": "microsoft-learn-github",
-      "id": "github-agentic-ai-business-professional",
-      "kind": "certification",
-      "title": "GitHub Certified: Agentic AI Business Professional (beta)",
-      "description": "As a candidate for this certification, you are in business professional roles including, but not limited to, product manager, program manager, technical project manager, and business analyst.",
-      "url": "https://learn.microsoft.com/en-us/credentials/certifications/agentic-ai-business-professional/",
-      "level": "Intermediate",
-      "role": "Business",
-      "platform": "Microsoft Learn",
-      "addedAt": "2026-11-06",
-      "verifiedAt": "2026-12-25"
     },
     {
       "provider": "OpenAI",
@@ -1722,6 +1665,63 @@
       "verifiedAt": "2026-12-25"
     },
     {
+      "provider": "GitHub",
+      "categories": [
+        "AI & Agents"
+      ],
+      "eligibility": "public",
+      "topics": [],
+      "source": "microsoft-learn-github",
+      "id": "github-copilot",
+      "kind": "certification",
+      "title": "GitHub Copilot",
+      "description": "Candidates for this exam should possess expertise in using GitHub Copilot to improve software development productivity, quality, and security. This includes responsible AI use, prompt engineering, Copilot features across various plans, and privacy safeguards.",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/github-copilot/",
+      "level": "Intermediate",
+      "role": "Developer",
+      "platform": "Microsoft Learn",
+      "addedAt": "2026-11-06",
+      "verifiedAt": "2026-12-26"
+    },
+    {
+      "provider": "GitHub",
+      "categories": [
+        "AI & Agents"
+      ],
+      "eligibility": "public",
+      "topics": [],
+      "source": "microsoft-learn-github",
+      "id": "github-agentic-ai-developer",
+      "kind": "certification",
+      "title": "GitHub Certified: Agentic AI Developer",
+      "description": "You should have subject matter expertise in operating, integrating, supervising, and governing AI agents inside production-grade SDLC workflows and development environments, ensuring reliability, safety, and velocity using GitHub as the system of record and control plane.",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/agentic-ai-developer/",
+      "level": "Intermediate",
+      "role": "Developer",
+      "platform": "Microsoft Learn",
+      "addedAt": "2026-11-06",
+      "verifiedAt": "2026-12-26"
+    },
+    {
+      "provider": "GitHub",
+      "categories": [
+        "AI & Agents"
+      ],
+      "eligibility": "public",
+      "topics": [],
+      "source": "microsoft-learn-github",
+      "id": "github-agentic-ai-business-professional",
+      "kind": "certification",
+      "title": "GitHub Certified: Agentic AI Business Professional (beta)",
+      "description": "As a candidate for this certification, you are in business professional roles including, but not limited to, product manager, program manager, technical project manager, and business analyst.",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/agentic-ai-business-professional/",
+      "level": "Intermediate",
+      "role": "Business",
+      "platform": "Microsoft Learn",
+      "addedAt": "2026-11-06",
+      "verifiedAt": "2026-12-26"
+    },
+    {
       "provider": "Google Cloud",
       "categories": [
         "AI & Agents"
@@ -1744,7 +1744,7 @@
         "currency": "USD"
       },
       "addedAt": "2026-11-11",
-      "verifiedAt": "2026-12-25"
+      "verifiedAt": "2026-12-26"
     },
     {
       "provider": "Google Cloud",
@@ -1769,7 +1769,7 @@
         "currency": "USD"
       },
       "addedAt": "2026-11-11",
-      "verifiedAt": "2026-12-25"
+      "verifiedAt": "2026-12-26"
     },
     {
       "provider": "Google Cloud",
@@ -1794,7 +1794,7 @@
         "currency": "USD"
       },
       "addedAt": "2026-11-11",
-      "verifiedAt": "2026-12-25"
+      "verifiedAt": "2026-12-26"
     }
   ]
 }
