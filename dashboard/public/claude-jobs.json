@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-27T09:50:45.937266+00:00",
-  "totalJobs": 1391,
+  "lastUpdated": "2026-12-28T10:52:47.977513+00:00",
+  "totalJobs": 1387,
   "sources": [
     "Anthropic",
     "Ashby",
@@ -11,23 +11,53 @@
   ],
   "jobs": [
     {
-      "id": "as-Clera-8c3769b3-bce3-41c1-b2fd-59297702d3b2",
-      "company": "Clera",
-      "position": "Founders Associate, Customer Growth",
-      "location": "Munich",
+      "id": "gr-similarweb-8413640",
+      "company": "Similarweb",
+      "position": "Data Engineer - Big Data",
+      "location": "Prague",
       "locations": [
-        "Munich"
+        "Prague"
       ],
       "remote": false,
-      "salary": "€48K – €65K",
-      "description": "ABOUT THE ROLE\n\nJoin a growing AI visibility software company as a technical point of contact for enterprise customers. You will guide customers from strategy through implementation, connecting business goals with technical execution and measuring the impact of their visibility in AI-powered...",
-      "applyUrl": "https://jobs.ashbyhq.com/Clera/8c3769b3-bce3-41c1-b2fd-59297702d3b2",
-      "source": "Ashby",
-      "sourceUrl": "https://jobs.ashbyhq.com/Clera/8c3769b3-bce3-41c1-b2fd-59297702d3b2",
-      "postedAt": "2026-12-25T17:24:17.694+00:00",
+      "salary": "",
+      "description": "Every business wants to win its market. Similarweb makes that possible with AI-powered digital data and intelligence that help companies make smarter decisions, uncover opportunities, and stay ahead. From websites and apps to search, marketplaces, and AI, we provide a comprehensive view of the...",
+      "applyUrl": "https://job-boards.greenhouse.io/similarweb/jobs/8413640",
+      "source": "Greenhouse",
+      "sourceUrl": "https://job-boards.greenhouse.io/similarweb/jobs/8413640",
+      "postedAt": "2026-12-28T05:11:44-05:00",
       "tags": [
         "Claude Code",
-        "Python"
+        "Python",
+        "AWS",
+        "Docker",
+        "Kubernetes",
+        "Cursor",
+        "MCP"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "gr-binance-5002565101",
+      "company": "Binance",
+      "position": "Pioneer Talent Program - Research Data Scientist (APAC Remote)",
+      "location": "Hong Kong · Singapore · Taiwan",
+      "locations": [
+        "Hong Kong",
+        "Singapore",
+        "Taiwan"
+      ],
+      "remote": false,
+      "salary": "",
+      "description": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an...",
+      "applyUrl": "https://job-boards.eu.greenhouse.io/binance/jobs/5002565101",
+      "source": "Greenhouse",
+      "sourceUrl": "https://job-boards.eu.greenhouse.io/binance/jobs/5002565101",
+      "postedAt": "2026-12-28T00:16:09-05:00",
+      "tags": [
+        "Claude Code",
+        "Python",
+        "Cursor",
+        "Copilot"
       ],
       "companyIcon": ""
     },
@@ -637,32 +667,6 @@
         "Node.js",
         "Cursor",
         "Copilot"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "gr-binance-5002607101",
-      "company": "Binance",
-      "position": "Android Engineer（APAC - Remote)",
-      "location": "Hong Kong · Taiwan",
-      "locations": [
-        "Hong Kong",
-        "Taiwan"
-      ],
-      "remote": false,
-      "salary": "",
-      "description": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an...",
-      "applyUrl": "https://job-boards.eu.greenhouse.io/binance/jobs/5002607101",
-      "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.eu.greenhouse.io/binance/jobs/5002607101",
-      "postedAt": "2026-12-23T22:26:04-05:00",
-      "tags": [
-        "Claude Code",
-        "Cursor",
-        "Copilot",
-        "Kotlin",
-        "Java",
-        "Redis"
       ],
       "companyIcon": ""
     },
@@ -1647,31 +1651,6 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-binance-5002565101",
-      "company": "Binance",
-      "position": "Pioneer Talent Program - Research Data Scientist (APAC Remote)",
-      "location": "Hong Kong · Singapore · Taiwan",
-      "locations": [
-        "Hong Kong",
-        "Singapore",
-        "Taiwan"
-      ],
-      "remote": false,
-      "salary": "",
-      "description": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an...",
-      "applyUrl": "https://job-boards.eu.greenhouse.io/binance/jobs/5002565101",
-      "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.eu.greenhouse.io/binance/jobs/5002565101",
-      "postedAt": "2026-12-23T08:02:11-05:00",
-      "tags": [
-        "Claude Code",
-        "Python",
-        "Cursor",
-        "Copilot"
-      ],
-      "companyIcon": ""
-    },
-    {
       "id": "gr-veeamsoftware-5033110101",
       "company": "Veeam Software",
       "position": "Performance QA Engineer",
@@ -1788,20 +1767,19 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-hellofresh-8395235",
+      "id": "gr-hellofresh-8395233",
       "company": "HelloFresh",
       "position": "Senior Software Engineer [OPERATIONS TECHNOLOGY]",
-      "location": "Boulder, Colorado, United States · Chicago, Illinois, United States",
+      "location": "Toronto, Ontario, Canada",
       "locations": [
-        "Boulder, Colorado, United States",
-        "Chicago, Illinois, United States"
+        "Toronto, Ontario, Canada"
       ],
       "remote": false,
       "salary": "",
-      "description": "Senior Software Engineer (Operations Technology) This is a hybrid position to either our Chicago or Boulder HelloFresh Headquarters Job Description We are hiring developers for the Ready-To-Eat (RTE) Manufacturing team. Our vision is to build the world’s leading, scalable, fully integrated, food...",
-      "applyUrl": "https://careers.hellofresh.com/global/en/job/8395235?gh_jid=8395235",
+      "description": "Senior Software Engineer (Operations Technology) This is a hybrid position to either Toronto HelloFresh Headquarters S'more about the team We are hiring developers for the Ready-To-Eat (RTE) Manufacturing team. Our vision is to build the world’s leading, scalable, fully integrated, food supply...",
+      "applyUrl": "https://careers.hellofresh.com/global/en/job/8395233?gh_jid=8395233",
       "source": "Greenhouse",
-      "sourceUrl": "https://careers.hellofresh.com/global/en/job/8395235?gh_jid=8395235",
+      "sourceUrl": "https://careers.hellofresh.com/global/en/job/8395233?gh_jid=8395233",
       "postedAt": "2026-12-23T00:16:17-05:00",
       "tags": [
         "Claude Code",
@@ -2580,19 +2558,19 @@
       "companyIcon": "https://www.anthropic.com/favicon.ico"
     },
     {
-      "id": "gr-zetaglobal-6290587004",
+      "id": "gr-zetaglobal-6281765004",
       "company": "Zeta Global",
       "position": "Lead Full Stack Engineer",
-      "location": "Remote - United States",
+      "location": "San Francisco, CA",
       "locations": [
-        "Remote - United States"
+        "San Francisco, CA"
       ],
-      "remote": true,
+      "remote": false,
       "salary": "$190,000 - $230,000,",
       "description": "WHO WE ARE Zeta Global (NYSE: ZETA) is the AI-Powered Marketing Cloud that leverages advanced artificial intelligence (AI) and trillions of consumer signals to make it easier for marketers to acquire, grow, and retain customers more efficiently. Through the Zeta Marketing Platform (ZMP), our vision...",
-      "applyUrl": "https://job-boards.greenhouse.io/zetaglobal/jobs/6290587004",
+      "applyUrl": "https://job-boards.greenhouse.io/zetaglobal/jobs/6281765004",
       "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/zetaglobal/jobs/6290587004",
+      "sourceUrl": "https://job-boards.greenhouse.io/zetaglobal/jobs/6281765004",
       "postedAt": "2026-12-22T12:06:57-05:00",
       "tags": [
         "Claude Code",
@@ -2609,19 +2587,19 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-zetaglobal-6290563004",
+      "id": "gr-zetaglobal-6281761004",
       "company": "Zeta Global",
       "position": "Senior Frontend Engineer",
-      "location": "Remote - United States",
+      "location": "San Francisco, CA",
       "locations": [
-        "Remote - United States"
+        "San Francisco, CA"
       ],
-      "remote": true,
+      "remote": false,
       "salary": "$170,000 - $190,000,",
       "description": "WHO WE ARE Zeta Global (NYSE: ZETA) is the AI-Powered Marketing Cloud that leverages advanced artificial intelligence (AI) and trillions of consumer signals to make it easier for marketers to acquire, grow, and retain customers more efficiently. Through the Zeta Marketing Platform (ZMP), our vision...",
-      "applyUrl": "https://job-boards.greenhouse.io/zetaglobal/jobs/6290563004",
+      "applyUrl": "https://job-boards.greenhouse.io/zetaglobal/jobs/6281761004",
       "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/zetaglobal/jobs/6290563004",
+      "sourceUrl": "https://job-boards.greenhouse.io/zetaglobal/jobs/6281761004",
       "postedAt": "2026-12-22T12:06:54-05:00",
       "tags": [
         "Claude Code",
@@ -2637,19 +2615,19 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-zetaglobal-6281753004",
+      "id": "gr-zetaglobal-6290616004",
       "company": "Zeta Global",
       "position": "Senior Full Stack Engineer",
-      "location": "San Francisco, CA",
+      "location": "Remote - United States",
       "locations": [
-        "San Francisco, CA"
+        "Remote - United States"
       ],
-      "remote": false,
+      "remote": true,
       "salary": "$170,000 - $190,000,",
       "description": "WHO WE ARE Zeta Global (NYSE: ZETA) is the AI-Powered Marketing Cloud that leverages advanced artificial intelligence (AI) and trillions of consumer signals to make it easier for marketers to acquire, grow, and retain customers more efficiently. Through the Zeta Marketing Platform (ZMP), our vision...",
-      "applyUrl": "https://job-boards.greenhouse.io/zetaglobal/jobs/6281753004",
+      "applyUrl": "https://job-boards.greenhouse.io/zetaglobal/jobs/6290616004",
       "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/zetaglobal/jobs/6281753004",
+      "sourceUrl": "https://job-boards.greenhouse.io/zetaglobal/jobs/6290616004",
       "postedAt": "2026-12-22T12:06:49-05:00",
       "tags": [
         "Claude Code",
@@ -2960,19 +2938,19 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-mongodb-7778975",
+      "id": "gr-mongodb-8036348",
       "company": "MongoDB",
       "position": "Senior Administrator - Business Systems",
-      "location": "India",
+      "location": "Gurugram",
       "locations": [
-        "India"
+        "Gurugram"
       ],
       "remote": false,
       "salary": "",
-      "description": "We are looking to speak to candidates who are based in India for our hybrid working model. About MongoDB The database market is massive, and MongoDB is at the head of its disruption. The MongoDB community is transforming industries and empowering developers to build amazing applications that people...",
-      "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=7778975",
+      "description": "The IT SaaS Engineering Team plays a critical role in optimizing MongoDB sales processes, streamlining customer interactions, and maximizing the efficiency of our sales efforts. By leveraging Salesforce, the team ensures that business users have the tools, automation, security, and governance...",
+      "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8036348",
       "source": "Greenhouse",
-      "sourceUrl": "https://www.mongodb.com/careers/job/?gh_jid=7778975",
+      "sourceUrl": "https://www.mongodb.com/careers/job/?gh_jid=8036348",
       "postedAt": "2026-12-22T09:28:14-05:00",
       "tags": [
         "Claude Code",
@@ -6876,32 +6854,6 @@
       "companyIcon": "https://monzo.com/favicon.ico"
     },
     {
-      "id": "gr-similarweb-8413640",
-      "company": "Similarweb",
-      "position": "Data Engineer - Big Data",
-      "location": "Prague",
-      "locations": [
-        "Prague"
-      ],
-      "remote": false,
-      "salary": "",
-      "description": "Every business wants to win its market. Similarweb makes that possible with AI-powered digital data and intelligence that help companies make smarter decisions, uncover opportunities, and stay ahead. From websites and apps to search, marketplaces, and AI, we provide a comprehensive view of the...",
-      "applyUrl": "https://job-boards.greenhouse.io/similarweb/jobs/8413640",
-      "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/similarweb/jobs/8413640",
-      "postedAt": "2026-12-17T06:49:26-05:00",
-      "tags": [
-        "Claude Code",
-        "Python",
-        "AWS",
-        "Docker",
-        "Kubernetes",
-        "Cursor",
-        "MCP"
-      ],
-      "companyIcon": ""
-    },
-    {
       "id": "gr-xntltd-5079084101",
       "company": "EXANTE",
       "position": "Headhunter – Technology (Executive & Senior Search)",
@@ -7434,28 +7386,6 @@
         "GCP",
         "Azure",
         "Kubernetes"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "as-apify-96d99efd-e259-448b-882b-b1015035b740",
-      "company": "Apify",
-      "position": "Junior Product Marketing Manager (AI)",
-      "location": "Prague",
-      "locations": [
-        "Prague"
-      ],
-      "remote": false,
-      "salary": "",
-      "description": "Apify is the largest marketplace of trusted tools for AI that automate work on the web. Thousands of Actors get web data, generate leads, monitor social media, track competitors, and integrate with existing apps and agents. Actors are created by a global community of builders who earn from them,...",
-      "applyUrl": "https://jobs.ashbyhq.com/apify/96d99efd-e259-448b-882b-b1015035b740",
-      "source": "Ashby",
-      "sourceUrl": "https://jobs.ashbyhq.com/apify/96d99efd-e259-448b-882b-b1015035b740",
-      "postedAt": "2026-12-16T13:01:53.648+00:00",
-      "tags": [
-        "Claude Code",
-        "React",
-        "MCP"
       ],
       "companyIcon": ""
     },
@@ -10742,29 +10672,6 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-samsara-8052685",
-      "company": "Samsara",
-      "position": "Senior Software Engineer, Agentic Customer Platform (Poland, Remote, B2B)",
-      "location": "Remote - Poland",
-      "locations": [
-        "Remote - Poland"
-      ],
-      "remote": true,
-      "salary": "",
-      "description": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping...",
-      "applyUrl": "https://www.samsara.com/company/careers/roles/8052685?gh_jid=8052685",
-      "source": "Greenhouse",
-      "sourceUrl": "https://www.samsara.com/company/careers/roles/8052685?gh_jid=8052685",
-      "postedAt": "2026-12-13T07:45:00-05:00",
-      "tags": [
-        "Claude Code",
-        "Cursor",
-        "GraphQL",
-        "MCP"
-      ],
-      "companyIcon": ""
-    },
-    {
       "id": "gr-spacex-8973113002",
       "company": "SpaceX",
       "position": "Site Reliability Engineer (Silicon Engineering)   ",
@@ -11641,6 +11548,29 @@
         "Node.js",
         "Cursor",
         "Copilot",
+        "Java"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "gr-binance-5002673101",
+      "company": "Binance",
+      "position": "Java Backend Engineer, Global Travel Rule (GTR)",
+      "location": "Hong Kong · Singapore",
+      "locations": [
+        "Hong Kong",
+        "Singapore"
+      ],
+      "remote": false,
+      "salary": "",
+      "description": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an...",
+      "applyUrl": "https://job-boards.eu.greenhouse.io/binance/jobs/5002673101",
+      "source": "Greenhouse",
+      "sourceUrl": "https://job-boards.eu.greenhouse.io/binance/jobs/5002673101",
+      "postedAt": "2026-12-10T22:53:56-05:00",
+      "tags": [
+        "Claude Code",
+        "AWS",
         "Java"
       ],
       "companyIcon": ""
@@ -17220,7 +17150,7 @@
       ],
       "remote": false,
       "salary": "",
-      "description": "About the business\n\nEtude operates in insurance, commercial real estate, and industrials. Our insurance business covers more than 5,000 properties with billions of dollars in insured value. Our real estate business owns approximately $1B of commercial property alongside the Kinder Family Office....",
+      "description": "ABOUT ETUDE\n\nAt Etude, we believe trust between counterparties is the foundation of good business. In a fast-changing economy, the world needs more fortresses: businesses built to last, strong enough that their customers never have to worry.\n\nPermanent capital and proprietary technology let us...",
       "applyUrl": "https://jobs.ashbyhq.com/etude/9b302514-f39b-4131-8c04-be80439ccb87",
       "source": "Ashby",
       "sourceUrl": "https://jobs.ashbyhq.com/etude/9b302514-f39b-4131-8c04-be80439ccb87",
@@ -17245,7 +17175,7 @@
       ],
       "remote": false,
       "salary": "",
-      "description": "About the business\n\nEtude operates in insurance, commercial real estate, and industrials. Our insurance business covers more than 5,000 properties with billions of dollars in insured value. Our real estate business owns approximately $1B of commercial property alongside the Kinder Family Office....",
+      "description": "ABOUT ETUDE\n\nAt Etude, we believe trust between counterparties is the foundation of good business. In a fast-changing economy, the world needs more fortresses: businesses built to last, strong enough that their customers never have to worry.\n\nPermanent capital and proprietary technology let us...",
       "applyUrl": "https://jobs.ashbyhq.com/etude/221d24a1-de0b-4479-a0dc-0c0f80106c93",
       "source": "Ashby",
       "sourceUrl": "https://jobs.ashbyhq.com/etude/221d24a1-de0b-4479-a0dc-0c0f80106c93",
@@ -17270,7 +17200,7 @@
       ],
       "remote": false,
       "salary": "",
-      "description": "About the business\n\nEtude operates in insurance, commercial real estate, and industrials. Our insurance business covers more than 5,000 properties with billions of dollars in insured value. Our real estate business owns approximately $1B of commercial property alongside the Kinder Family Office....",
+      "description": "ABOUT ETUDE\n\nAt Etude, we believe trust between counterparties is the foundation of good business. In a fast-changing economy, the world needs more fortresses: businesses built to last, strong enough that their customers never have to worry.\n\nPermanent capital and proprietary technology let us...",
       "applyUrl": "https://jobs.ashbyhq.com/etude/afd2e2b6-c456-4ad0-8a19-c6d812fc5e96",
       "source": "Ashby",
       "sourceUrl": "https://jobs.ashbyhq.com/etude/afd2e2b6-c456-4ad0-8a19-c6d812fc5e96",
@@ -18092,19 +18022,19 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-affirm-8011040003",
+      "id": "gr-affirm-8011038003",
       "company": "Affirm",
       "position": "Staff Product Manager, Consumer Growth Loyalty",
-      "location": "Remote Canada",
+      "location": "Remote US",
       "locations": [
-        "Remote Canada"
+        "Remote US"
       ],
       "remote": true,
-      "salary": "$181,000 - $241,000",
+      "salary": "$230,000 - $290,000",
       "description": "At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. About the Product team The Product team listens to our customers’ needs and translates those insights into a clear...",
-      "applyUrl": "https://job-boards.greenhouse.io/affirm/jobs/8011040003",
+      "applyUrl": "https://job-boards.greenhouse.io/affirm/jobs/8011038003",
       "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/affirm/jobs/8011040003",
+      "sourceUrl": "https://job-boards.greenhouse.io/affirm/jobs/8011038003",
       "postedAt": "2026-12-01T14:26:48-05:00",
       "tags": [
         "Claude Code",
@@ -18113,19 +18043,19 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-affirm-7829427003",
+      "id": "gr-affirm-7829429003",
       "company": "Affirm",
       "position": "Staff Software Engineer, Mobile (App Infrastructure)",
-      "location": "Remote US",
+      "location": "Remote Canada",
       "locations": [
-        "Remote US"
+        "Remote Canada"
       ],
       "remote": true,
-      "salary": "$230,000 - $290,000",
+      "salary": "$181,000 - $241,000",
       "description": "At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. App Infrastructure is the team behind Affirm's shared mobile app infrastructure — the platform every other mobile...",
-      "applyUrl": "https://job-boards.greenhouse.io/affirm/jobs/7829427003",
+      "applyUrl": "https://job-boards.greenhouse.io/affirm/jobs/7829429003",
       "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/affirm/jobs/7829427003",
+      "sourceUrl": "https://job-boards.greenhouse.io/affirm/jobs/7829429003",
       "postedAt": "2026-12-01T14:26:48-05:00",
       "tags": [
         "Claude Code",
@@ -23311,27 +23241,6 @@
         "Claude Code",
         "Python",
         "Cursor"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "le-vacancies-dd394ddd-5dbc-4e8d-af44-65789062e100",
-      "company": "Vacancies",
-      "position": "Manual Web QA Engineer",
-      "location": "Kyiv",
-      "locations": [
-        "Kyiv"
-      ],
-      "remote": true,
-      "salary": "",
-      "description": "We are a global IT product company shaping the future of real-time social connection. We have millions of users across North America, Europe, Latin America, and MENA, and we build next-gen mobile and web apps for the live-streaming and social networking niches. The market will exceed $206 billion...",
-      "applyUrl": "https://jobs.lever.co/vacancies/dd394ddd-5dbc-4e8d-af44-65789062e100",
-      "source": "Lever",
-      "sourceUrl": "https://jobs.lever.co/vacancies/dd394ddd-5dbc-4e8d-af44-65789062e100",
-      "postedAt": "2026-11-13T13:27:38.292000+00:00",
-      "tags": [
-        "Claude Code",
-        "MongoDB"
       ],
       "companyIcon": ""
     },
@@ -29584,7 +29493,7 @@
       ],
       "remote": false,
       "salary": "",
-      "description": "About the business\n\nEtude operates in insurance, commercial real estate, and industrials. Our insurance business covers more than 5,000 properties with billions of dollars in insured value. Our real estate business owns approximately $1B of commercial property alongside the Kinder Family Office....",
+      "description": "ABOUT ETUDE\n\nAt Etude, we believe trust between counterparties is the foundation of good business. In a fast-changing economy, the world needs more fortresses: businesses built to last, strong enough that their customers never have to worry.\n\nPermanent capital and proprietary technology let us...",
       "applyUrl": "https://jobs.ashbyhq.com/etude/bcb6c67a-cc8e-4f4b-9b33-0b813e6c72d4",
       "source": "Ashby",
       "sourceUrl": "https://jobs.ashbyhq.com/etude/bcb6c67a-cc8e-4f4b-9b33-0b813e6c72d4",
@@ -31429,7 +31338,7 @@
       ],
       "remote": false,
       "salary": "",
-      "description": "About the business\n\nEtude operates in insurance, commercial real estate, and industrials. Our insurance business covers more than 5,000 properties with billions of dollars in insured value. Our real estate business owns approximately $1B of commercial property alongside the Kinder Family Office....",
+      "description": "ABOUT ETUDE\n\nAt Etude, we believe trust between counterparties is the foundation of good business. In a fast-changing economy, the world needs more fortresses: businesses built to last, strong enough that their customers never have to worry.\n\nPermanent capital and proprietary technology let us...",
       "applyUrl": "https://jobs.ashbyhq.com/etude/7f67f0ae-295c-47a0-a622-50f5323cb9fb",
       "source": "Ashby",
       "sourceUrl": "https://jobs.ashbyhq.com/etude/7f67f0ae-295c-47a0-a622-50f5323cb9fb",
@@ -33762,7 +33671,7 @@
       ],
       "remote": false,
       "salary": "",
-      "description": "About the business\n\nEtude operates in insurance, commercial real estate, and industrials. Our insurance business covers more than 5,000 properties with billions of dollars in insured value. Our real estate business owns approximately $1B of commercial property alongside the Kinder Family Office....",
+      "description": "ABOUT ETUDE\n\nAt Etude, we believe trust between counterparties is the foundation of good business. In a fast-changing economy, the world needs more fortresses: businesses built to last, strong enough that their customers never have to worry.\n\nPermanent capital and proprietary technology let us...",
       "applyUrl": "https://jobs.ashbyhq.com/etude/cfa1bfa4-e3de-4024-8ecb-431c4dc8418b",
       "source": "Ashby",
       "sourceUrl": "https://jobs.ashbyhq.com/etude/cfa1bfa4-e3de-4024-8ecb-431c4dc8418b",
@@ -33780,7 +33689,7 @@
     {
       "id": "le-pigment-82144cf5-b990-4625-8d1a-54c4752ae529",
       "company": "Pigment",
-      "position": "EPM Technical Account Manager - Paris",
+      "position": "Customer Success Architect, EPM - Paris",
       "location": "Paris",
       "locations": [
         "Paris"
